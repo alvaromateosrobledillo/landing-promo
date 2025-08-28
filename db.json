@@ -1,0 +1,73 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "category": "MÓVIL",
+      "name": "Llamadas ilimitadas 35GB",
+      "price": 8,
+      "period": "€/Mes",
+      "note": "IVA incl. · Permanencia de 12 meses"
+    },
+    {
+      "id": "2",
+      "category": "MÓVIL",
+      "name": "Llamadas ilimitadas 55GB",
+      "price": 11,
+      "period": "€/Mes",
+      "note": "IVA incl. · Permanencia de 12 meses"
+    },
+    {
+      "id": "3",
+      "category": "MÓVIL",
+      "name": "Llamadas ilimitadas 75GB",
+      "price": 15,
+      "period": "€/Mes",
+      "note": "IVA incl. · Permanencia de 12 meses"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "1",
+      "question": "¿Cuál es el premio o bonificación?",
+      "answer": "Bonificación de X€ en la factura tras validar la promoción."
+    },
+    {
+      "id": "2",
+      "question": "¿Cuándo se aplica?",
+      "answer": "En la primera factura posterior a la validación."
+    },
+    {
+      "id": "3",
+      "question": "¿Pueden participar antiguos clientes?",
+      "answer": "Sí, siempre que cumplan las bases de la promoción vigente."
+    }
+  ],
+  "contacts": [
+    {
+      "id": "e9ec",
+      "planId": "callme",
+      "name": "alva",
+      "phone": "6878548016",
+      "zip": "00006",
+      "email": null
+    },
+    {
+      "id": "7361",
+      "planId": "callme",
+      "name": "alva",
+      "phone": "6878548016",
+      "zip": "00006",
+      "email": "inesartana15@gmail.com",
+      "createdAt": "2025-08-27T14:23:18.597Z"
+    },
+    {
+      "id": "dff5",
+      "planId": "callme",
+      "name": "777",
+      "phone": "687854801",
+      "zip": "28011",
+      "email": "inesartana15@gmail.com",
+      "createdAt": "2025-08-28T06:48:25.620Z"
+    }
+  ]
+}
